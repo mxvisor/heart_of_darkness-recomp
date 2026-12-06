@@ -1,0 +1,379 @@
+;;
+;;  Heart of Darkness Win32 import bridges, generated from the import table of HODWIN32.EXE
+;;  (argc from the MinGW x86 headers) by SR-SDK/tools/gen_import_shim.py.
+;;  Each proc pops its stdcall arguments before returning into the emulated caller.
+;;  Generated: 2026-12-02
+;;
+
+include llasm.llinc
+include Game-asm-calls.llinc
+
+; (KERNEL32.dll)
+func LoadLibraryExA_c a0, a1, a2
+proc LoadLibraryExA_asm2c public
+
+        Call_Asm_Stack3 LoadLibraryExA_c
+
+        Call_Asm_Return 3
+
+endp ; end procedure LoadLibraryExA_asm2c
+
+; (KERNEL32.dll)
+func GetUserDefaultLangID_c
+proc GetUserDefaultLangID_asm2c public
+
+        Call_Asm_Stack0 GetUserDefaultLangID_c
+
+        Call_Asm_Return 0
+
+endp ; end procedure GetUserDefaultLangID_asm2c
+
+; (KERNEL32.dll)
+func GetSystemInfo_c a0
+proc GetSystemInfo_asm2c public
+
+        Call_Asm_Stack1 GetSystemInfo_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure GetSystemInfo_asm2c
+
+; (KERNEL32.dll)
+func WaitForSingleObject_c a0, a1
+proc WaitForSingleObject_asm2c public
+
+        Call_Asm_Stack2 WaitForSingleObject_c
+
+        Call_Asm_Return 2
+
+endp ; end procedure WaitForSingleObject_asm2c
+
+; (KERNEL32.dll)
+func ResumeThread_c a0
+proc ResumeThread_asm2c public
+
+        Call_Asm_Stack1 ResumeThread_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure ResumeThread_asm2c
+
+; (KERNEL32.dll)
+func CreateThread_c a0, a1, a2, a3, a4, a5
+proc CreateThread_asm2c public
+
+        Call_Asm_Stack6 CreateThread_c
+
+        Call_Asm_Return 6
+
+endp ; end procedure CreateThread_asm2c
+
+; (KERNEL32.dll)
+func CreateEventA_c a0, a1, a2, a3
+proc CreateEventA_asm2c public
+
+        Call_Asm_Stack4 CreateEventA_c
+
+        Call_Asm_Return 4
+
+endp ; end procedure CreateEventA_asm2c
+
+; (KERNEL32.dll)
+func SuspendThread_c a0
+proc SuspendThread_asm2c public
+
+        Call_Asm_Stack1 SuspendThread_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure SuspendThread_asm2c
+
+; (KERNEL32.dll)
+func SetEvent_c a0
+proc SetEvent_asm2c public
+
+        Call_Asm_Stack1 SetEvent_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure SetEvent_asm2c
+
+; (KERNEL32.dll)
+func FreeLibrary_c a0
+proc FreeLibrary_asm2c public
+
+        Call_Asm_Stack1 FreeLibrary_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure FreeLibrary_asm2c
+
+; (KERNEL32.dll)
+func ExitThread_c a0
+proc ExitThread_asm2c public
+
+        Call_Asm_Stack1 ExitThread_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure ExitThread_asm2c
+
+; (KERNEL32.dll)
+func ResetEvent_c a0
+proc ResetEvent_asm2c public
+
+        Call_Asm_Stack1 ResetEvent_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure ResetEvent_asm2c
+
+; (KERNEL32.dll)
+func WaitForMultipleObjects_c a0, a1, a2, a3
+proc WaitForMultipleObjects_asm2c public
+
+        Call_Asm_Stack4 WaitForMultipleObjects_c
+
+        Call_Asm_Return 4
+
+endp ; end procedure WaitForMultipleObjects_asm2c
+
+; (KERNEL32.dll)
+func TerminateProcess_c a0, a1
+proc TerminateProcess_asm2c public
+
+        Call_Asm_Stack2 TerminateProcess_c
+
+        Call_Asm_Return 2
+
+endp ; end procedure TerminateProcess_asm2c
+
+; (KERNEL32.dll)
+func GetTickCount_c
+proc GetTickCount_asm2c public
+
+        Call_Asm_Stack0 GetTickCount_c
+
+        Call_Asm_Return 0
+
+endp ; end procedure GetTickCount_asm2c
+
+; (KERNEL32.dll)
+func RtlUnwind_c a0, a1, a2, a3
+proc RtlUnwind_asm2c public
+
+        Call_Asm_Stack4 RtlUnwind_c
+
+        Call_Asm_Return 4
+
+endp ; end procedure RtlUnwind_asm2c
+
+; (KERNEL32.dll)
+func GetCurrentThreadId_c
+proc GetCurrentThreadId_asm2c public
+
+        Call_Asm_Stack0 GetCurrentThreadId_c
+
+        Call_Asm_Return 0
+
+endp ; end procedure GetCurrentThreadId_asm2c
+
+; (KERNEL32.dll)
+func TlsSetValue_c a0, a1
+proc TlsSetValue_asm2c public
+
+        Call_Asm_Stack2 TlsSetValue_c
+
+        Call_Asm_Return 2
+
+endp ; end procedure TlsSetValue_asm2c
+
+; (KERNEL32.dll)
+func TlsAlloc_c
+proc TlsAlloc_asm2c public
+
+        Call_Asm_Stack0 TlsAlloc_c
+
+        Call_Asm_Return 0
+
+endp ; end procedure TlsAlloc_asm2c
+
+; (KERNEL32.dll)
+func SetLastError_c a0
+proc SetLastError_asm2c public
+
+        Call_Asm_Stack1 SetLastError_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure SetLastError_asm2c
+
+; (KERNEL32.dll)
+func TlsGetValue_c a0
+proc TlsGetValue_asm2c public
+
+        Call_Asm_Stack1 TlsGetValue_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure TlsGetValue_asm2c
+
+; (KERNEL32.dll)
+func InterlockedDecrement_c a0
+proc InterlockedDecrement_asm2c public
+
+        Call_Asm_Stack1 InterlockedDecrement_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure InterlockedDecrement_asm2c
+
+; (KERNEL32.dll)
+func InterlockedIncrement_c a0
+proc InterlockedIncrement_asm2c public
+
+        Call_Asm_Stack1 InterlockedIncrement_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure InterlockedIncrement_asm2c
+
+; (KERNEL32.dll)
+func LCMapStringA_c a0, a1, a2, a3, a4, a5
+proc LCMapStringA_asm2c public
+
+        Call_Asm_Stack6 LCMapStringA_c
+
+        Call_Asm_Return 6
+
+endp ; end procedure LCMapStringA_asm2c
+
+; (KERNEL32.dll)
+func LCMapStringW_c a0, a1, a2, a3, a4, a5
+proc LCMapStringW_asm2c public
+
+        Call_Asm_Stack6 LCMapStringW_c
+
+        Call_Asm_Return 6
+
+endp ; end procedure LCMapStringW_asm2c
+
+; (USER32.dll)
+func MsgWaitForMultipleObjects_c a0, a1, a2, a3, a4
+proc MsgWaitForMultipleObjects_asm2c public
+
+        Call_Asm_Stack5 MsgWaitForMultipleObjects_c
+
+        Call_Asm_Return 5
+
+endp ; end procedure MsgWaitForMultipleObjects_asm2c
+
+; (USER32.dll)
+func SendMessageA_c a0, a1, a2, a3
+proc SendMessageA_asm2c public
+
+        Call_Asm_Stack4 SendMessageA_c
+
+        Call_Asm_Return 4
+
+endp ; end procedure SendMessageA_asm2c
+
+; (USER32.dll)
+func FindWindowA_c a0, a1
+proc FindWindowA_asm2c public
+
+        Call_Asm_Stack2 FindWindowA_c
+
+        Call_Asm_Return 2
+
+endp ; end procedure FindWindowA_asm2c
+
+; (USER32.dll)
+func RegisterClassExA_c a0
+proc RegisterClassExA_asm2c public
+
+        Call_Asm_Stack1 RegisterClassExA_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure RegisterClassExA_asm2c
+
+; (USER32.dll)
+func LoadStringA_c a0, a1, a2, a3
+proc LoadStringA_asm2c public
+
+        Call_Asm_Stack4 LoadStringA_c
+
+        Call_Asm_Return 4
+
+endp ; end procedure LoadStringA_asm2c
+
+; (ADVAPI32.dll)
+func RegQueryValueExA_c a0, a1, a2, a3, a4, a5
+proc RegQueryValueExA_asm2c public
+
+        Call_Asm_Stack6 RegQueryValueExA_c
+
+        Call_Asm_Return 6
+
+endp ; end procedure RegQueryValueExA_asm2c
+
+; (ADVAPI32.dll)
+func RegOpenKeyExA_c a0, a1, a2, a3, a4
+proc RegOpenKeyExA_asm2c public
+
+        Call_Asm_Stack5 RegOpenKeyExA_c
+
+        Call_Asm_Return 5
+
+endp ; end procedure RegOpenKeyExA_asm2c
+
+; (ADVAPI32.dll)
+func RegCloseKey_c a0
+proc RegCloseKey_asm2c public
+
+        Call_Asm_Stack1 RegCloseKey_c
+
+        Call_Asm_Return 1
+
+endp ; end procedure RegCloseKey_asm2c
+
+; (ADVAPI32.dll)
+func RegSetValueExA_c a0, a1, a2, a3, a4, a5
+proc RegSetValueExA_asm2c public
+
+        Call_Asm_Stack6 RegSetValueExA_c
+
+        Call_Asm_Return 6
+
+endp ; end procedure RegSetValueExA_asm2c
+
+; (WINMM.dll)
+func joyGetPosEx_c a0, a1
+proc joyGetPosEx_asm2c public
+
+        Call_Asm_Stack2 joyGetPosEx_c
+
+        Call_Asm_Return 2
+
+endp ; end procedure joyGetPosEx_asm2c
+
+; (WINMM.dll)
+func joyGetDevCapsA_c a0, a1, a2
+proc joyGetDevCapsA_asm2c public
+
+        Call_Asm_Stack3 joyGetDevCapsA_c
+
+        Call_Asm_Return 3
+
+endp ; end procedure joyGetDevCapsA_asm2c
+
+; (DINPUT.dll)
+func DirectInputCreateA_c a0, a1, a2, a3
+proc DirectInputCreateA_asm2c public
+
+        Call_Asm_Stack4 DirectInputCreateA_c
+
+        Call_Asm_Return 4
+
+endp ; end procedure DirectInputCreateA_asm2c
