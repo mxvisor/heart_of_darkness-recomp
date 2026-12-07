@@ -24,10 +24,6 @@ void Game_WinStart(void);
  * that a real window would get (see runtime/win32/README.md) */
 #define GAME_WINAPI_ACTIVATE_APP_ON_IDLE 1
 
-/* the on-screen gamepad for touch devices (runtime/core/touchgamepad.c): the
- * D-pad and the buttons send the game's keys */
-#define GAME_WINAPI_TOUCH_GAMEPAD 1
-
 
 /* DirectSound as a sound card's driver: the game waits for the write cursor (a
  * hardware cursor ahead of the play cursor), not for the end of what it wrote */
