@@ -117,3 +117,16 @@ define joyGetPosEx joyGetPosEx_asm2c
 
 ; game/WinApi-game-impl.c: the code the game makes at run time for the shading of a rectangle
 func Game_ShadeRows esi, ebx, edx, eax, ecx, edi
+
+; game/WinApi-game-impl.c: the display mode the game asks for (the pushes of 640/480 at
+; loc_433DD2/loc_433DCD, instruction_replacements.sci): 512x384 with the frame crop mod
+func Game_DisplayWidth
+func Game_DisplayHeight
+; game/WinApi-game-impl.c: the doubling blit of the picture into the locked
+; surface (the call of loc_437870 at loc_4375C6, instruction_replacements.sci);
+; with the frame crop mod on the picture is shifted geometrically by the shake
+; components and clipped to the surface so the shake stays inside it
+func Game_DoubleBlit edx, ecx
+; game/WinApi-game-impl.c: the shake x/y offsets (esi/eax at the imul of
+; loc_40D3D9, instruction_replacements.sci), applied by Game_DoubleBlit
+func Game_SetShake esi, eax

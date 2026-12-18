@@ -34,4 +34,13 @@ void Game_WinStart(void);
  * PostQuitMessage, and that ends the message loop */
 #define GAME_WINAPI_DESTROY_MESSAGE 1
 
+/* the black borders around the picture (WinApi-game-impl.c): the mod asks
+ * DirectDraw for 512x384 instead of 640x480; off by default, turned on by
+ * Frame_Crop of the settings file or the panel's item from the next start
+ * ($HOD_FRAME_CROP overrides both) */
+int Game_FrameCropConfig(const char *key, const char *value);
+#define GAME_CONFIG_KEY(key, value) Game_FrameCropConfig(key, value)
+void Game_FrameCropOsdItems(void);
+#define GAME_OSD_ITEMS() Game_FrameCropOsdItems()
+
 #endif /* _GAME_HOOKS_H_INCLUDED_ */
